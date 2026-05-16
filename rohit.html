@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohit Kumar Sharma Portfolio</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+    }
+
+    header{
+      position:fixed;
+      top:0;
+      width:100%;
+      padding:15px 10%;
+      background:rgba(255,255,255,0.05);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      backdrop-filter: blur(10px);
+    }
+
+    .logo{
+      color:#38bdf8;
+      font-size:22px;
+      font-weight:bold;
+    }
+
+    section{
+      padding:100px 10% 50px;
+    }
+
+    .hero{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      justify-content:space-between;
+      min-height:100vh;
+    }
+
+    .text{
+      flex:1;
+      min-width:280px;
+    }
+
+    .text h1{
+      font-size:45px;
+    }
+
+    .text h1 span{
+      color:#38bdf8;
+    }
+
+    .text p{
+      margin-top:10px;
+      color:#cbd5e1;
+      line-height:1.6;
+    }
+
+    .card{
+      margin-top:20px;
+      padding:20px;
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.1);
+      border-radius:15px;
+    }
+
+    .img{
+      flex:1;
+      display:flex;
+      justify-content:center;
+    }
+
+    .img img{
+      width:280px;
+      height:280px;
+      border-radius:50%;
+      border:4px solid #38bdf8;
+      object-fit:cover;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:32px;
+      color:#38bdf8;
+      margin-bottom:20px;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">ROHIT</div>
+</header>
+
+<section class="hero">
+
+  <div class="text">
+    <h1>Hello, I'm <span>Rohit Kumar Sharma</span></h1>
+    <p>Personal Student Portfolio</p>
+
+    <div class="card">
+      <p><b>Address:</b> Mugma</p>
+      <p><b>Education:</b> 7th Pass from SGD Modern School</p>
+      <p><b>Mobile:</b> 90123456XX</p>
+      <p><b>Email:</b> ROHIT****@GMAIL.COM</p>
+    </div>
+  </div>
+
+  <div class="img">
+    <img src="webcam-toy-photo8.jpg" alt="Profile Image">
+  </div>
+
+</section>
+
+<section>
+  <h2 class="section-title">About Me</h2>
+  <div class="card">
+    <p>This is a simple personal portfolio website of Rohit Kumar Sharma. It contains personal details and profile image.</p>
+  </div>
+</section>
+
+</body>
+</html>
